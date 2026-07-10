@@ -1,0 +1,98 @@
+[
+  {
+    "carrier_id": "CAR-201",
+    "carrier_name": "SafeExpress",
+    "reliability_score": 0.94,
+    "available_capacity": 1200,
+    "supported_routes": ["RT-MUM-DEL", "RT-DEL-JAI", "RT-MUM-KOC", "RT-DEL-KOL"],
+    "cost_per_km": 45.0,
+    "avg_delivery_time_hours": 28,
+    "current_load_percentage": 62,
+    "contact_email": "ops@safeexpress.in",
+    "is_available": true
+  },
+  {
+    "carrier_id": "CAR-202",
+    "carrier_name": "Rivigo",
+    "reliability_score": 0.91,
+    "available_capacity": 800,
+    "supported_routes": ["RT-MUM-DEL", "RT-CHE-BLR", "RT-KOL-HYD", "RT-DEL-JAI"],
+    "cost_per_km": 38.5,
+    "avg_delivery_time_hours": 24,
+    "current_load_percentage": 75,
+    "contact_email": "dispatch@rivigo.com",
+    "is_available": true
+  },
+  {
+    "carrier_id": "CAR-203",
+    "carrier_name": "TCI Freight",
+    "reliability_score": 0.88,
+    "available_capacity": 1500,
+    "supported_routes": ["RT-MUM-DEL", "RT-MUM-KOC", "RT-CHE-BLR", "RT-KOL-HYD", "RT-DEL-JAI"],
+    "cost_per_km": 42.0,
+    "avg_delivery_time_hours": 32,
+    "current_load_percentage": 55,
+    "contact_email": "logistics@tcifreight.in",
+    "is_available": true
+  },
+  {
+    "carrier_id": "CAR-204",
+    "carrier_name": "VRL Logistics",
+    "reliability_score": 0.85,
+    "available_capacity": 2000,
+    "supported_routes": ["RT-MUM-DEL", "RT-CHE-BLR", "RT-MUM-KOC", "RT-KOL-HYD"],
+    "cost_per_km": 35.0,
+    "avg_delivery_time_hours": 36,
+    "current_load_percentage": 40,
+    "contact_email": "operations@vrl.in",
+    "is_available": true
+  },
+  {
+    "carrier_id": "CAR-205",
+    "carrier_name": "XpressBees",
+    "reliability_score": 0.82,
+    "available_capacity": 600,
+    "supported_routes": ["RT-DEL-JAI", "RT-CHE-BLR", "RT-KOL-HYD"],
+    "cost_per_km": 32.0,
+    "avg_delivery_time_hours": 20,
+    "current_load_percentage": 80,
+    "contact_email": "ops@xpressbees.com",
+    "is_available": true
+  },
+  {
+    "carrier_id": "CAR-206",
+    "carrier_name": "Ecom Express",
+    "reliability_score": 0.79,
+    "available_capacity": 400,
+    "supported_routes": ["RT-MUM-DEL", "RT-DEL-JAI"],
+    "cost_per_km": 30.0,
+    "avg_delivery_time_hours": 22,
+    "current_load_percentage": 90,
+    "contact_email": "dispatch@ecomexpress.in",
+    "is_available": false
+  },
+  {
+    "carrier_id": "CAR-207",
+    "carrier_name": "Shadowfax",
+    "reliability_score": 0.87,
+    "available_capacity": 900,
+    "supported_routes": ["RT-CHE-BLR", "RT-MUM-KOC", "RT-KOL-HYD", "RT-DEL-JAI"],
+    "cost_per_km": 40.0,
+    "avg_delivery_time_hours": 26,
+    "current_load_percentage": 58,
+    "contact_email": "logistics@shadowfax.in",
+    "is_available": true
+  },
+  {
+    "carrier_id": "CAR-208",
+    "carrier_name": "DTDC Express",
+    "reliability_score": 0.83,
+    "available_capacity": 1100,
+    "supported_routes": ["RT-MUM-DEL", "RT-CHE-BLR", "RT-MUM-KOC", "RT-DEL-KOL", "RT-KOL-HYD"],
+    "cost_per_km": 37.0,
+    "avg_delivery_time_hours": 30,
+    "current_load_percentage": 65,
+    "contact_email": "ops@dtdc.com",
+    "is_available": true
+  }
+]
